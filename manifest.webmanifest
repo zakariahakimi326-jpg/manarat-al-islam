@@ -1,0 +1,13 @@
+{
+  "name": "منارة الإسلام",
+  "short_name": "منارة الإسلام",
+  "description": "آموزش قرآن کریم و علوم اسلامی",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#0d5b48",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
